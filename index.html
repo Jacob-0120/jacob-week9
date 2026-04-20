@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chang-ching fu</title>
+    <style>
+        /* 基礎字體與排版設定 */
+        body {
+            font-family: "Times New Roman", Times, serif;
+            line-height: 1.5;
+            padding: 20px;
+        }
+
+        /* 外層容器：模擬截圖中的卡片陰影效果 */
+        .container {
+            border: 1px solid #ccc;
+            padding: 20px;
+            box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+            max-width: 650px;
+            margin: 0 auto;
+            background-color: white;
+        }
+
+        /* Inline-block 標籤設定 (黃底藍框) */
+        .inline-box {
+            display: inline-block;
+            background-color: yellow;
+            border: 1px solid blue;
+            padding: 0 4px;
+        }
+
+        /* 浮動區塊設定 (綠框與捲軸) */
+        .float-box {
+            float: right; /* 讓區塊靠右浮動，文字會環繞它 */
+            border: 3px solid #8BC34A; /* 綠色邊框 */
+            width: 130px;
+            height: 140px;
+            overflow: auto; /* 當內容超過高度時自動出現捲軸 */
+            margin-left: 15px; /* 讓左側文字與浮動區塊保持一點距離 */
+            margin-bottom: 5px;
+            padding: 10px;
+            box-sizing: border-box; /* 讓 padding 不會撐破設定的寬高 */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="float-box">
+            A float div with overflow auto. A float div with overflow auto. A float div with overflow auto.
+        </div>
+        
+        <p>
+            (Just long sentence.) Let me not to the marriage of true minds Admit impediments. 
+            <span class="inline-box">Love</span> is not love Which alters when it alteration finds, Or bends with the remover to remove: O, no! it is an ever-fix`ed mark, That looks on tempests and is never shaken; It is the star to every wand'ring bark, Whose worth's unknown, although his heighth be taken. 
+            <span class="inline-box">Love's</span> not Time's fool, though rosy lips and cheeks Within his bending sickle's compass come; 
+            <span class="inline-box">Love</span> alters not with his brief hours and weeks, But bears it out even to the edge of doom: If this be error and upon me proved, I never writ, nor no man ever loved.
+        </p>
+    </div>
+
+</body>
+</html>
